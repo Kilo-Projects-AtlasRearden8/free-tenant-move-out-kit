@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cleaning List — Free Printable Kit</title>
+<style>
+  :root { --ink: #111827; --muted: #4b5563; --line: #e5e7eb; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.5; margin: 0; padding: 16px; background: #ffffff; }
+  .page { max-width: 720px; margin: 0 auto; }
+  header { border-bottom: 3px double var(--ink); padding-bottom: 12px; margin-bottom: 20px; }
+  h1 { font-size: 22px; margin: 0 0 4px 0; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  .meta { font-size: 12.5px; color: var(--muted); margin-top: 6px; border-top: 1px solid var(--line); padding-top: 8px; }
+  h2 { font-size: 16px; margin: 20px 0 8px 0; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  h3 { font-size: 14px; margin: 16px 0 6px 0; }
+  p { margin: 8px 0; }
+  ul { margin: 6px 0 10px 0; padding-left: 20px; }
+  li { margin: 3px 0; }
+  .task { display: flex; align-items: flex-start; gap: 8px; margin: 5px 0; }
+  .task input { margin-top: 2px; width: 16px; height: 16px; flex-shrink: 0; }
+  .task label { cursor: pointer; user-select: none; }
+  .task.done label { text-decoration: line-through; color: var(--muted); }
+  .callout { background: #f3f4f6; border-left: 4px solid #6b7280; padding: 10px 14px; margin: 12px 0; font-size: 13.5px; }
+  .links { font-size: 13px; margin-top: 16px; }
+  .links a { color: #2563eb; text-decoration: underline; }
+  .links a:visited { color: #5b21b6; }
+  footer { margin-top: 26px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; }
+  footer strong { color: var(--ink); }
+  @media print {
+    body { padding: 0; background: #ffffff; }
+    .no-print { display: none !important; }
+    .page { max-width: none; margin: 0; padding: 14px 16px; }
+    a { text-decoration: none; color: var(--ink); }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>Cleaning List</h1>
+  <div class="subtitle">Fillable &bull; Printable &bull; No account needed</div>
+  <div class="meta">Asdale Dynamics, LLC &bull; Education only — not legal advice</div>
+</header>
+
+<p class="no-print">Landlords often deduct cleaning fees from security deposits. This list covers the cleaning most move-out inspections expect. Print it and check off each room as you finish it.</p>
+
+<h2>Supplies to gather</h2>
+<ul>
+  <li>All-purpose cleaner</li>
+  <li>Glass cleaner</li>
+  <li>Baking soda and white vinegar (for tough kitchen and bathroom buildup)</li>
+  <li>Microfiber cloths and sponges</li>
+  <li>A scrub brush or old toothbrush</li>
+  <li>A mop and bucket</li>
+  <li>A vacuum cleaner</li>
+  <li>Trash bags</li>
+</ul>
+
+<h2>Kitchen</h2>
+<div class="task"><input type="checkbox" id="k1"><label for="k1">Wipe down the inside and outside of all cabinets and drawers; remove crumbs and spilled food.</label></div>
+<div class="task"><input type="checkbox" id="k2"><label for="k2">Clean the refrigerator and freezer inside and out; defrost if needed; remove all food.</label></div>
+<div class="task"><input type="checkbox" id="k3"><label for="k3">Clean the oven and stovetop, including burner pans and knobs.</label></div>
+<div class="task"><input type="checkbox" id="k4"><label for="k4">Wipe down the microwave inside and out.</label></div>
+<div class="task"><input type="checkbox" id="k5"><label for="k5">Clean the sink and faucet; run the disposal with citrus peels or baking soda if it smells.</label></div>
+<div class="task"><input type="checkbox" id="k6"><label for="k6">Wipe countertops and backsplash.</label></div>
+<div class="task"><input type="checkbox" id="k7"><label for="k7">Sweep and mop the floor, including corners and behind the refrigerator and stove if you can move them safely.</label></div>
+
+<h2>Bathroom(s)</h2>
+<div class="task"><input type="checkbox" id="b1"><label for="b1">Scrub the toilet inside and out, including the base and behind the seat.</label></div>
+<div class="task"><input type="checkbox" id="b2"><label for="b2">Clean the sink, faucet, and countertop; remove toothpaste and soap scum.</label></div>
+<div class="task"><input type="checkbox" id="b3"><label for="b3">Scrub the shower and tub, including tiles, grout, and the shower door or curtain.</label></div>
+<div class="task"><input type="checkbox" id="b4"><label for="b4">Clean the mirror.</label></div>
+<div class="task"><input type="checkbox" id="b5"><label for="b5">Sweep and mop the floor.</label></div>
+<div class="task"><input type="checkbox" id="b6"><label for="b6">Empty all trash and replace the liner if one was provided.</label></div>
+
+<h2>Living room and bedrooms</h2>
+<div class="task"><input type="checkbox" id="lr1"><label for="lr1">Dust all surfaces, including shelves, baseboards, ceiling fans, window sills, and light fixtures.</label></div>
+<div class="task"><input type="checkbox" id="lr2"><label for="lr2">Wipe down door frames and light switches.</label></div>
+<div class="task"><input type="checkbox" id="lr3"><label for="lr3">Vacuum carpets thoroughly; spot-clean stains.</label></div>
+<div class="task"><input type="checkbox" id="lr4"><label for="lr4">Sweep and mop hard floors.</label></div>
+<div class="task"><input type="checkbox" id="lr5"><label for="lr5">Remove all personal items from closets and drawers.</label></div>
+<div class="task"><input type="checkbox" id="lr6"><label for="lr6">Clean inside closet shelves and wipe closet walls.</label></div>
+<div class="task"><input type="checkbox" id="lr7"><label for="lr7">Remove nails or picture hooks if your lease requires it, then fill holes with spackle and touch up paint if you have matching paint.</label></div>
+
+<h2>Windows and doors</h2>
+<div class="task"><input type="checkbox" id="w1"><label for="w1">Clean windows and window tracks inside.</label></div>
+<div class="task"><input type="checkbox" id="w2"><label for="w2">Wipe down sliding door tracks.</label></div>
+<div class="task"><input type="checkbox" id="w3"><label for="w3">Remove cobwebs from corners and ceiling edges.</label></div>
+<div class="task"><input type="checkbox" id="w4"><label for="w4">Make sure all windows latch and close.</label></div>
+
+<h2>Whole unit</h2>
+<div class="task"><input type="checkbox" id="u1"><label for="u1">Remove all trash, recycling, and items left behind.</label></div>
+<div class="task"><input type="checkbox" id="u2"><label for="u2">Sweep and mop or vacuum all floors one final time.</label></div>
+<div class="task"><input type="checkbox" id="u3"><label for="u3">Check that the thermostat is set to a reasonable temperature.</label></div>
+<div class="task"><input type="checkbox" id="u4"><label for="u4">Lock all windows and doors.</label></div>
+
+<h2>Rooms not listed</h2>
+<p class="no-print">If your unit has a garage, patio, balcony, storage closet, or laundry area, clean those too: sweep floors, remove trash, and wipe surfaces.</p>
+<div class="task"><input type="checkbox" id="x1"><label for="x1">Garage / patio / balcony / storage closet / laundry area cleaned (check if your unit has one).</label></div>
+
+<div class="links">
+  <p>Related documents in this kit:</p>
+  <ul>
+    <li><a href="move-out-checklist.html">Move-Out Checklist</a></li>
+    <li><a href="damage-photo-guide.html">Damage Photo Guide</a></li>
+    <li><a href="notice-to-vacate.html">Notice to Vacate Template</a></li>
+  </ul>
+</div>
+
+<div class="callout">
+  <strong>Not legal advice.</strong> This kit is education only. Your lease may require specific cleaning standards; follow your lease where it is stricter than this list. Laws vary by state.
+</div>
+
+<footer>
+  Made available free by <strong>Asdale Dynamics, LLC</strong>. Print as many copies as you need. No account required.
+</footer>
+
+</div>
+</body>
+</html>
